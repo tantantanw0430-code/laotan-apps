@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-11-28 19:04:04",
+  "update_time": "2026-11-29 19:04:01",
   "total_stocks": 5581,
-  "result_count": 381,
+  "result_count": 382,
   "results": [
     {
       "code": "601398",
@@ -195,7 +195,7 @@
       "income_growth": 13.59,
       "market_cap": 6940.9,
       "dynamic_pe": 16.61,
-      "forecast_net": 370.82,
+      "forecast_net": 369.69,
       "est_net": 417.8,
       "notice_date": "2026-10-30"
     },
@@ -237,7 +237,7 @@
       "income_growth": 38.01,
       "market_cap": 4673.4,
       "dynamic_pe": 10.31,
-      "forecast_net": 241.66,
+      "forecast_net": 241.73,
       "est_net": 453.24,
       "notice_date": "2026-10-27"
     },
@@ -365,6 +365,20 @@
       "dynamic_pe": 11.2,
       "forecast_net": 134.99,
       "est_net": 136.61,
+      "notice_date": "2026-10-30"
+    },
+    {
+      "code": "000807",
+      "name": "云铝股份",
+      "matched": "条件1",
+      "single_net": 39.28,
+      "single_income": 176.35,
+      "net_growth": 140.92,
+      "income_growth": 17.62,
+      "market_cap": 740.8,
+      "dynamic_pe": 5.08,
+      "forecast_net": 145.75,
+      "est_net": 145.87,
       "notice_date": "2026-10-30"
     },
     {
@@ -2743,7 +2757,7 @@
       "income_growth": 51.59,
       "market_cap": 156.6,
       "dynamic_pe": 20.66,
-      "forecast_net": 6.65,
+      "forecast_net": 6.63,
       "est_net": 7.58,
       "notice_date": "2026-10-27"
     },
