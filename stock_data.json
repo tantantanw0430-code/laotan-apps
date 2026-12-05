@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-04 19:03:55",
+  "update_time": "2026-12-05 19:04:05",
   "total_stocks": 5582,
-  "result_count": 382,
+  "result_count": 383,
   "results": [
     {
       "code": "601398",
@@ -1231,7 +1231,7 @@
       "income_growth": 47.87,
       "market_cap": 760.3,
       "dynamic_pe": 12.93,
-      "forecast_net": 24.73,
+      "forecast_net": 24.67,
       "est_net": 58.82,
       "notice_date": "2026-10-29"
     },
@@ -1315,7 +1315,7 @@
       "income_growth": 479.25,
       "market_cap": 316.0,
       "dynamic_pe": 3.83,
-      "forecast_net": 24.66,
+      "forecast_net": 24.29,
       "est_net": 82.5,
       "notice_date": "2026-10-30"
     },
@@ -1651,7 +1651,7 @@
       "income_growth": 84.44,
       "market_cap": 436.3,
       "dynamic_pe": 18.73,
-      "forecast_net": 22.81,
+      "forecast_net": 22.56,
       "est_net": 23.29,
       "notice_date": "2026-10-28"
     },
@@ -3336,20 +3336,6 @@
       "notice_date": "2026-10-23"
     },
     {
-      "code": "605111",
-      "name": "新洁能",
-      "matched": "条件1",
-      "single_net": 1.44,
-      "single_income": 7.23,
-      "net_growth": 44.61,
-      "income_growth": 58.62,
-      "market_cap": 147.1,
-      "dynamic_pe": 25.84,
-      "forecast_net": 5.41,
-      "est_net": 5.69,
-      "notice_date": "2026-10-29"
-    },
-    {
       "code": "600110",
       "name": "诺德股份",
       "matched": "条件1",
@@ -3362,6 +3348,20 @@
       "forecast_net": 4.46,
       "est_net": 5.76,
       "notice_date": "2026-10-22"
+    },
+    {
+      "code": "605111",
+      "name": "新洁能",
+      "matched": "条件1",
+      "single_net": 1.44,
+      "single_income": 7.23,
+      "net_growth": 44.61,
+      "income_growth": 58.62,
+      "market_cap": 147.1,
+      "dynamic_pe": 25.84,
+      "forecast_net": 5.41,
+      "est_net": 5.69,
+      "notice_date": "2026-10-29"
     },
     {
       "code": "603279",
@@ -3765,7 +3765,7 @@
       "income_growth": 47.31,
       "market_cap": 394.2,
       "dynamic_pe": 25.34,
-      "forecast_net": 3.39,
+      "forecast_net": 3.35,
       "est_net": 3.96,
       "notice_date": "2026-10-28"
     },
@@ -4414,6 +4414,20 @@
       "notice_date": "2026-10-29"
     },
     {
+      "code": "003010",
+      "name": "若羽臣",
+      "matched": "条件1",
+      "single_net": 0.64,
+      "single_income": 12.34,
+      "net_growth": 96.9,
+      "income_growth": 50.56,
+      "market_cap": 82.9,
+      "dynamic_pe": 21.66,
+      "forecast_net": 3.81,
+      "est_net": 3.83,
+      "notice_date": "2026-10-28"
+    },
+    {
       "code": "300121",
       "name": "阳谷华泰",
       "matched": "条件1",
@@ -4745,7 +4759,7 @@
       "income_growth": 64.07,
       "market_cap": 34.5,
       "dynamic_pe": 0.57,
-      "forecast_net": 1.03,
+      "forecast_net": 1.02,
       "est_net": 1.73,
       "notice_date": "2026-10-29"
     },
