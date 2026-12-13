@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-12 23:21:37",
+  "update_time": "2026-12-13 19:04:16",
   "total_stocks": 5583,
   "result_count": 381,
   "results": [
@@ -573,7 +573,7 @@
       "income_growth": 20.94,
       "market_cap": 612.0,
       "dynamic_pe": 6.9,
-      "forecast_net": 81.36,
+      "forecast_net": 82.75,
       "est_net": 88.69,
       "notice_date": "2026-10-22"
     },
@@ -1609,7 +1609,7 @@
       "income_growth": 10.49,
       "market_cap": 346.9,
       "dynamic_pe": 15.01,
-      "forecast_net": 17.49,
+      "forecast_net": 17.63,
       "est_net": 23.1,
       "notice_date": "2026-10-30"
     },
@@ -1749,7 +1749,7 @@
       "income_growth": 23.3,
       "market_cap": 155.2,
       "dynamic_pe": 6.79,
-      "forecast_net": 16.08,
+      "forecast_net": 16.72,
       "est_net": 22.86,
       "notice_date": "2026-10-29"
     },
@@ -2015,7 +2015,7 @@
       "income_growth": 9.82,
       "market_cap": 77.4,
       "dynamic_pe": 2.75,
-      "forecast_net": 11.53,
+      "forecast_net": 10.89,
       "est_net": 28.12,
       "notice_date": "2026-10-27"
     },
@@ -2141,7 +2141,7 @@
       "income_growth": 24.04,
       "market_cap": 510.3,
       "dynamic_pe": 24.83,
-      "forecast_net": 13.65,
+      "forecast_net": 13.63,
       "est_net": 20.56,
       "notice_date": "2026-10-23"
     },
@@ -4199,7 +4199,7 @@
       "income_growth": 40.84,
       "market_cap": 80.4,
       "dynamic_pe": 29.25,
-      "forecast_net": 2.51,
+      "forecast_net": 2.53,
       "est_net": 2.75,
       "notice_date": "2026-10-29"
     },
