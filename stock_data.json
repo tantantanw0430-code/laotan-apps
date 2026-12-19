@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-18 19:03:42",
+  "update_time": "2026-12-19 19:03:40",
   "total_stocks": 5583,
-  "result_count": 380,
+  "result_count": 382,
   "results": [
     {
       "code": "601398",
@@ -545,7 +545,7 @@
       "income_growth": 90.02,
       "market_cap": 1579.5,
       "dynamic_pe": 15.85,
-      "forecast_net": 75.43,
+      "forecast_net": 75.45,
       "est_net": 99.68,
       "notice_date": "2026-10-28"
     },
@@ -643,7 +643,7 @@
       "income_growth": 16.8,
       "market_cap": 1622.9,
       "dynamic_pe": 16.0,
-      "forecast_net": 100.73,
+      "forecast_net": 100.42,
       "est_net": 101.42,
       "notice_date": "2026-10-30"
     },
@@ -769,7 +769,7 @@
       "income_growth": 12.21,
       "market_cap": 421.6,
       "dynamic_pe": 7.35,
-      "forecast_net": 57.18,
+      "forecast_net": 57.1,
       "est_net": 57.36,
       "notice_date": "2026-10-29"
     },
@@ -1483,7 +1483,7 @@
       "income_growth": 34.89,
       "market_cap": 338.3,
       "dynamic_pe": 17.39,
-      "forecast_net": 16.91,
+      "forecast_net": 16.86,
       "est_net": 19.45,
       "notice_date": "2026-10-20"
     },
@@ -1763,7 +1763,7 @@
       "income_growth": 44.66,
       "market_cap": 222.8,
       "dynamic_pe": 5.36,
-      "forecast_net": 21.41,
+      "forecast_net": 21.66,
       "est_net": 41.6,
       "notice_date": "2026-10-24"
     },
@@ -2172,6 +2172,20 @@
       "forecast_net": 10.49,
       "est_net": 14.69,
       "notice_date": "2026-10-29"
+    },
+    {
+      "code": "000680",
+      "name": "山推股份",
+      "matched": "条件2",
+      "single_net": 3.3,
+      "single_income": 40.84,
+      "net_growth": 19.68,
+      "income_growth": 17.21,
+      "market_cap": 118.7,
+      "dynamic_pe": 8.19,
+      "forecast_net": 14.42,
+      "est_net": 14.49,
+      "notice_date": "2026-10-30"
     },
     {
       "code": "002440",
@@ -3051,7 +3065,7 @@
       "income_growth": 42.91,
       "market_cap": 106.5,
       "dynamic_pe": 16.34,
-      "forecast_net": 5.9,
+      "forecast_net": 5.89,
       "est_net": 6.52,
       "notice_date": "2026-10-27"
     },
@@ -3236,6 +3250,20 @@
       "forecast_net": 6.9,
       "est_net": 7.18,
       "notice_date": "2026-10-29"
+    },
+    {
+      "code": "002145",
+      "name": "钛能化学",
+      "matched": "条件1",
+      "single_net": 1.54,
+      "single_income": 22.06,
+      "net_growth": 171.7,
+      "income_growth": 10.53,
+      "market_cap": 156.5,
+      "dynamic_pe": 16.14,
+      "forecast_net": 9.14,
+      "est_net": 9.69,
+      "notice_date": "2026-10-21"
     },
     {
       "code": "300072",
@@ -3723,7 +3751,7 @@
       "income_growth": 62.4,
       "market_cap": 103.1,
       "dynamic_pe": 27.87,
-      "forecast_net": 3.62,
+      "forecast_net": 3.25,
       "est_net": 3.7,
       "notice_date": "2026-10-29"
     },
