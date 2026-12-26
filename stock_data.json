@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-25 19:03:35",
+  "update_time": "2026-12-26 19:03:21",
   "total_stocks": 5585,
-  "result_count": 390,
+  "result_count": 391,
   "results": [
     {
       "code": "601398",
@@ -503,7 +503,7 @@
       "income_growth": 178.95,
       "market_cap": 327.1,
       "dynamic_pe": 4.42,
-      "forecast_net": 46.1,
+      "forecast_net": 47.83,
       "est_net": 74.08,
       "notice_date": "2026-10-29"
     },
@@ -573,7 +573,7 @@
       "income_growth": 20.94,
       "market_cap": 617.4,
       "dynamic_pe": 6.96,
-      "forecast_net": 82.75,
+      "forecast_net": 82.73,
       "est_net": 88.69,
       "notice_date": "2026-10-22"
     },
@@ -867,7 +867,7 @@
       "income_growth": 15.31,
       "market_cap": 553.4,
       "dynamic_pe": 12.66,
-      "forecast_net": 40.93,
+      "forecast_net": 40.72,
       "est_net": 43.72,
       "notice_date": "2026-10-28"
     },
@@ -895,7 +895,7 @@
       "income_growth": 45.97,
       "market_cap": 1655.8,
       "dynamic_pe": 28.27,
-      "forecast_net": 42.16,
+      "forecast_net": 42.17,
       "est_net": 58.57,
       "notice_date": "2026-10-30"
     },
@@ -1782,6 +1782,20 @@
       "notice_date": "2026-10-30"
     },
     {
+      "code": "301661",
+      "name": "猎奇智能",
+      "matched": "条件1",
+      "single_net": 4.74,
+      "single_income": 6.12,
+      "net_growth": 2568.09,
+      "income_growth": 321.63,
+      "market_cap": 238.4,
+      "dynamic_pe": 4.9,
+      "forecast_net": 5.95,
+      "est_net": 48.65,
+      "notice_date": "2026-12-02"
+    },
+    {
       "code": "601101",
       "name": "昊华能源",
       "matched": "条件1",
@@ -1791,7 +1805,7 @@
       "income_growth": 23.3,
       "market_cap": 163.7,
       "dynamic_pe": 7.16,
-      "forecast_net": 16.72,
+      "forecast_net": 17.1,
       "est_net": 22.86,
       "notice_date": "2026-10-29"
     },
@@ -3303,7 +3317,7 @@
       "income_growth": 5.26,
       "market_cap": 56.9,
       "dynamic_pe": 8.28,
-      "forecast_net": 3.3,
+      "forecast_net": 3.13,
       "est_net": 6.4,
       "notice_date": "2026-10-23"
     },
@@ -4255,7 +4269,7 @@
       "income_growth": 104.69,
       "market_cap": 62.4,
       "dynamic_pe": 16.7,
-      "forecast_net": 2.6,
+      "forecast_net": 2.55,
       "est_net": 3.74,
       "notice_date": "2026-10-27"
     },
